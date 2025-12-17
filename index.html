@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Inspiration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Travel Inspiration ✨</h1>
+    <input type="text" id="searchInput" placeholder="Search destination...">
+
+    <div class="filters">
+      <button data-type="all" class="active">All</button>
+      <button data-type="Beach">Beach</button>
+      <button data-type="City">City</button>
+      <button data-type="Nature">Nature</button>
+    </div>
+  </header>
+
+  <main class="cards" id="cardsContainer"></main>
+
+  <!-- MODAL -->
+  <div class="modal hidden" id="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
